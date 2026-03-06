@@ -1,0 +1,220 @@
+.navigation {
+  margin: 20px;
+}
+
+.navigation ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navigation ul li {
+  font-size: 30px;
+}
+
+.navigation ul li span {
+  padding: 10px 0 0;
+  border-radius: 9999px;
+}
+
+#create-Btn {
+  margin-left: auto;
+}
+
+.openCreateBtn {
+  padding: 16px 30px;
+  font-size: 20px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.openCreateBtn:hover {
+  background-color: #212529;
+  color: white;
+}
+
+.task {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 5px 20px 5px;
+  gap: 20px;
+}
+
+.taskBox-header {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.task > .taskBox {
+  margin-top: 0;
+  flex: 0 0 calc((100% - 80px) / 5);
+  box-sizing: border-box;
+  border: 2px solid black;
+  height: auto;
+  border-radius: 10px;
+  padding: 16px 18px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.taskBox h2 {
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.deleteBtn {
+  display: flex;
+  padding: 6px;
+  font-size: 10px;
+  text-align: justify;
+  margin-left: auto;
+  border: 1px solid #212529;
+  background-color: transparent;
+  color: #212529;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+}
+
+.deleteBtn:hover {
+  background-color: #212529;
+  color: white;
+}
+
+.taskBox .taskList {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.taskBox .taskRow {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  justify-content: space-between;
+  width: 100%;
+  cursor: pointer;
+}
+
+.addBtn {
+  margin-top: auto;
+  cursor: pointer;
+}
+
+.addBtn:hover {
+  background-color: #212529;
+  color: white;
+}
+
+.newTaskBox {
+  opacity: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transition: all 0.3s ease-in-out;
+  z-index: -1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.newTaskBox.open {
+  opacity: 1;
+  z-index: 999;
+}
+
+.newTaskBox div {
+  box-sizing: border-box;
+  border: 2px solid black;
+  height: auto;
+  width: 300px;
+  padding: 20px 25px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.newTaskBox div h2 {
+  text-align: center;
+  margin: 5px;
+}
+
+.closeCreateBtn {
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.closeCreateBtn:hover {
+  background-color: gray;
+  color: white;
+}
+
+.navigation.blur {
+  filter: blur(8px);
+}
+
+.task.blur {
+  filter: blur(8px);
+}
+
+.newSubTask {
+  opacity: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transition: all 0.3s ease-in-out;
+  z-index: -1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.newSubTask.open {
+  opacity: 1;
+  z-index: 999;
+}
+
+.newSubTask div {
+  box-sizing: border-box;
+  border: 2px solid black;
+  height: auto;
+  width: 300px;
+  padding: 20px 25px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.newSubTask div h2 {
+  text-align: center;
+  margin: 5px;
+}
+
+.closeTaskBtn {
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.closeTaskBtn:hover {
+  background-color: gray;
+  color: white;
+}
