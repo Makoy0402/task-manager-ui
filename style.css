@@ -71,10 +71,13 @@
 }
 
 .deleteBtn {
-  display: flex;
+  display: inline-flex;
+  flex-shrink: 0; /* keeps button size fixed */
+  align-self: flex-start; /* prevents the button from stretching */
+  justify-content: center;
+  align-items: center;
   padding: 6px;
   font-size: 10px;
-  text-align: justify;
   margin-left: auto;
   border: 1px solid #212529;
   background-color: transparent;
