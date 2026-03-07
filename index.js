@@ -18,6 +18,7 @@ const newTaskBox = document.querySelector(".newTaskBox");
 
 // Create Open
 openCreateBtn.addEventListener("click", () => {
+  newTaskTitle.value = "";
   newTaskBox.classList.add("open");
   navHead.classList.add("blur");
   taskSection.classList.add("blur");
@@ -25,6 +26,8 @@ openCreateBtn.addEventListener("click", () => {
 
 taskSection.addEventListener("click", (event) => {
   if (!event.target.classList.contains("addBtn")) return;
+
+  addTaskTitle.value = "";
 
   newSubTask.classList.add("open");
   navHead.classList.add("blur");
